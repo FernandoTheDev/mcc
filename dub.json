@@ -1,0 +1,12 @@
+{
+	"name": "mariac",
+	"description": "The Maria Compiler",
+	"license": "MIT",
+	"copyright": "Copyright © 2026, Fernando Dev",
+	"authors": [
+		"Fernando Dev"
+	],
+	"targetType": "executable",
+	"targetName": "mcc",
+	"dflags": ["-betterC"]
+}
